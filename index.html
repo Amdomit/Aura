@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA</title>
+    <!-- Fuentes tipográficas requeridas por el sistema de diseño de la clase -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Montserrat:wght@700&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Style/style.css">
+</head>
+<body>
+
+    <!-- CABECERA PRINCIPAL  -->
+    <header id="cabecera-global">
+        <div class="logotipo">
+            <img src="img/mi-logo.png" alt="Logo de AURA" class="imagen-logo">
+            <span>AURA</span>
+        </div>
+        <!-- Contenedor Flexbox para enlaces de navegación -->
+        <nav class="enlaces-navegacion">
+    <a href="inicio.html" class="enlace-simple boton-nav">Iniciar Sesión</a>
+    <a href="registro.html" class="boton-destacado boton-nav">Crear una cuenta</a>
+    <a href="index.html#creadores" class="enlace-artista boton-nav">Para artistas</a>
+</nav>
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <main class="contenedor-principal">
+        
+        <!-- COMPONENTE HERO BANNER -->
+        <section class="seccion-hero">
+            <div class="contenido-hero">
+                <h1 class="titulo-hero">TU SONIDO.<br>TU ENERGÍA.<br><span class="texto-gradiente">TU AURA</span></h1>
+                <p class="descripcion-hero">Explora listas de reproducción creadas para cada momento de tu día o libera tu creatividad subiendo tus propias producciones sin intermediarios.</p>
+                <div class="botones-hero">
+                    <a href="#" class="boton-hero-relleno">Eleva tu AURA</a>
+                    <a href="#" class="boton-hero-linea">Zona de Creadores</a>
+                </div>
+            </div>
+            <div class="indicadores-carrusel">
+                <span class="circulo-indicador"></span>
+                <span class="circulo-indicador activo"></span>
+            </div>
+        </section>
+
+        <!-- BARRA DE BÚSQUEDA Y ACCIONES -->
+        <section class="seccion-busqueda">
+            <div class="campo-busqueda-wrapper">
+                <span class="icono-buscar">🔍</span>
+                <input type="text" placeholder="Busca canciones, artistas, bandas, podcast...">
+            </div>
+            <div class="acciones-rapidas">
+                <a href="subir.html" style="text-decoration: none;">
+                    <button class="pildora-accion">Sube el tuyo</button>
+                </a>
+                
+                <a href="djaura.html" style="text-decoration: none;">
+                <button class="pildora-accion">Conéctate con DJ Aura</button>
+                </a>
+            </div>
+        </section>
+
+        <!-- SECCIÓN TENDENCIAS -->
+        <section class="seccion-tendencias">
+            <h2 class="subtitulo-inter">Eleva tu <span class="marca-purpura">AURA</span> con las últimas tendencias</h2>
+            
+            <div class="contenedor-carrusel">
+    
+                <div class="pista-carrusel">
+                <a href="perfil-quevedo.html" class="tarjeta-artista-link">
+                    <div class="tarjeta-artista posicion-1"></div>
+                </a>
+                <a href="sabrina.html" class="tarjeta-artista-link">
+                    <div class="tarjeta-artista posicion-2"></div>
+                </a>
+                 <a href="badbunny.html" class="tarjeta-artista-link">
+                    <div class="tarjeta-artista posicion-3"></div>
+                </a>
+            </div>
+    
+            </div>
+            
+                <div class="centro-bucle">
+                    <a href="letras.html" style="text-decoration: none;">
+                        <button class="boton-pildora-purpura">Explora las listas de reproducción de moda</button>
+                    </a>
+                </div>
+        </section>
+
+        <!-- SECCIÓN CARACTERÍSTICAS MIXTA (FLEXBOX) -->
+            <section class="seccion-caracteristicas">
+        <div class="tarjeta-mix-semanal">
+            <h3 class="titulo-mix">Weekly<br>Discover Mix</h3>
+            
+            <div class="contenedor-capas-portada">
+                <div class="capa-portada frontal">
+                    <img src="img/l.jpg" alt="Weekly Discover Mix" class="imagen-portada">
+                    <span class="texto-frontal-overlay">Weekly Discover Mix</span>
+                </div>
+                <div class="capa-portada intermedia">
+                    <img src="img/album.jpg" alt="Mix recomendado" class="imagen-portada">
+                </div>
+                <div class="capa-portada trasera">
+                    <img src="img/portada.jpg" alt="Mix antiguo" class="imagen-portada">
+                </div>
+            </div>
+
+            <div class="reacciones-usuarios">
+                <div class="grupo-avatares">
+                    <img src="img/usuario1.jpg" alt="Avatar usuario" class="avatar-real">
+                    <img src="img/usuario2.jpg" alt="Avatar usuario" class="avatar-real">
+                    <img src="img/usuario3.jpg" alt="Avatar usuario" class="avatar-real">
+                    <img src="img/usuario4.jpg" alt="Avatar usuario" class="avatar-real">
+                    <img src="img/usuario5.jpg" alt="Avatar usuario" class="avatar-real">
+                    
+                </div>
+                <span class="badge-reaccion">&#128402;</span>
+            </div>
+        </div>
+
+        <div class="bloque-informacion">
+            <ul class="lista-puntos-personalizada">
+                <li><span class="punto-azul">●</span> Personaliza Playlists</li>
+                <li><span class="punto-azul">●</span> Sube tus canciones</li>
+                <li><span class="punto-azul">●</span> Escucha sin conexión</li>
+            </ul>
+            <div class="caja-contador-metrica">
+                <p class="texto-metrica">Canciones reproduciéndose ahora.</p>
+                <span class="numero-metrica">+50M</span>
+            </div>
+        </div>
+    </section>
+
+        <!-- SECCIÓN GÉNEROS POPULARES -->
+        <section class="seccion-generos">
+            <h2 class="subtitulo-inter">Generos Populares</h2>
+            <div class="cuadricula-generos">
+                <div class="caja-genero indie">
+                    <span class="icono-genero">🎸</span>
+                    <p>Indie Rock</p>
+                </div>
+                <div class="caja-genero lofi">
+                    <span class="icono-genero">🌌</span>
+                    <p>Lo-Fi / Chill</p>
+                </div>
+                <div class="caja-genero podcast">
+                    <span class="icono-genero">🎙️</span>
+                    <p>Podcasts / Talk</p>
+                </div>
+                <div class="caja-genero urban">
+                    <span class="icono-genero">⚡</span>
+                    <p>Urban / Trap</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANNER DE COMPONENTE CTA PARA ARTISTAS -->
+        <section class="tarjeta-cta-artistas" id="creadores">
+            <div class="capa-oscura-cta">
+                <h2 class="titulo-cta">¿Eres Artista o Podcaster?</h2>
+                <p class="parrafo-cta">Sube tus pistas, conecta con miles de oyentes en la isla y en todo el mundo, y analiza tu impacto en tiempo real. Todo desde un solo lugar.</p>
+                <a href="subir.html" class="tarjeta-artista-link">
+                <button class="boton-cta-ejecutar">Sube tu contenido ahora</button>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA CENTRALIZADO -->
+    <footer id="pie-pagina-global">
+        <div class="fila-superior-footer">
+            <div class="marca-footer">
+                <img src="img/mi-logo.png" alt="Logo de AURA" class="imagen-logo">
+                <span>AURA</span>
+            </div>
+            <div class="bloque-enlaces-footer">
+                <p>Tendencias Mundiales | Géneros Populares | Listas de Moda</p>
+                <p>Sube tu Música | Centro para Artistas | Estadísticas</p>
+                <p>Sobre Nosotros | Soporte | Contacto</p>
+            </div>
+        </div>
+        <div class="fila-inferior-footer">
+            <p>&copy; 2026 AURA Music Inc. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

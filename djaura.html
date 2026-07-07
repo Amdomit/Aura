@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA - DJ Aura Player</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Montserrat:wght@700&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Style/style.css">
+</head>
+<body>
+
+    <div class="contenedor-escritorio-aura">
+
+        <!-- CABECERA PRINCIPAL -->
+        <header id="cabecera-global">
+            <div class="logotipo">
+                <img src="img/mi-logo.png" alt="Logo de AURA" class="imagen-logo">
+                <span>AURA</span>
+            </div>
+            <nav class="enlaces-navegacion">
+                <a href="index.html" class="enlace-simple boton-nav">Inicio</a>
+                <a href="inicio.html" class="enlace-simple boton-nav">Iniciar Sesión</a>
+                <a href="registro.html" class="boton-destacado boton-nav">Crear una cuenta</a>
+            </nav>
+        </header>
+
+        <!-- CUERPO DE LA INTERFAZ -->
+        <main class="contenido-perfil-pc">
+            <div class="contenedor-dj-reproductor">
+                
+                <div class="saludo-dj-container">
+                    <h1>Hola!!<br>Soy tu DJ Aura</h1>
+                </div>
+
+                <div class="isotipo-dj-visual">
+                    <img src="img/mi-logo.png" alt="Aura Isotipo" class="imagen-isotipo-grande">
+                </div>
+
+                <div class="modulo-reproductor-neumorfico">
+                    
+                    <div class="mini-portada-wrapper">
+                        <img id="reproductor-portada" src="img/debi-tirar-mas-fotos.jpg" alt="Portada">
+                    </div>
+
+                    <h2 id="reproductor-titulo" class="titulo-cancion-reproductor">Debí Tirar Más Fotos</h2>
+
+                    <div class="barra-progreso-contenedor">
+                        <div class="linea-progreso-base">
+                            <div id="reproductor-progreso" class="progreso-actual" style="width: 0%;"></div>
+                        </div>
+                        <div class="tiempos-reproduccion">
+                            <span class="tiempo-actual">0:00</span>
+                            <span id="reproductor-tiempo-total" class="tiempo-total">1:20</span>
+                        </div>
+                    </div>
+
+                    <div class="controles-remotos">
+                        <button id="btn-prev" class="btn-control-skip">⏮</button>
+                        <button id="btn-play" class="btn-control-play">▶</button>
+                        <button id="btn-next" class="btn-control-skip">⏭</button>
+                    </div>
+
+                </div>
+
+            </div>
+        </main>
+
+        <footer id="pie-pagina-global">
+            <div class="fila-superior-footer">
+                <div class="marca-footer">
+                    <img src="img/mi-logo.png" alt="Logo de AURA" class="imagen-logo">
+                    <span>AURA</span>
+                </div>
+                <div class="bloque-enlaces-footer">
+                    <p>Tendencias Mundiales | Géneros Populares | Listas de Moda</p>
+                    <p>Sube tu Música | Centro para Artistas | Estadísticas</p>
+                    <p>Sobre Nosotros | Soporte | Contacto</p>
+                </div>
+            </div>
+            <div class="fila-inferior-footer">
+                <p>&copy; 2026 AURA Music Inc. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

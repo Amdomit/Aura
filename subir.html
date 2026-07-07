@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA - Sube tu Contenido</title>
+    <!-- Fuentes tipográficas del sistema de diseño de tu clase -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Montserrat:wght@700&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+    <!-- Enlace a tu CSS Externo original -->
+    <link rel="stylesheet" href="Style/style.css">
+</head>
+<body>
+
+    <div class="contenedor-escritorio-aura">
+
+        <!-- CABECERA PRINCIPAL (Ancho completo) -->
+        <header id="cabecera-global">
+            <div class="logotipo">
+                <img src="img/mi-logo.png" alt="Logo de AURA" class="imagen-logo">
+                <span>AURA</span>
+            </div>
+            <nav class="enlaces-navegacion">
+                <a href="index.html" class="enlace-simple boton-nav">Inicio</a>
+                <a href="inicio.html" class="enlace-simple boton-nav">Iniciar Sesión</a>
+                <a href="registro.html" class="boton-destacado boton-nav">Crear una cuenta</a>
+            </nav>
+        </header>
+
+        <!-- CUERPO DE LA INTERFAZ -->
+        <main class="contenido-perfil-pc">
+            
+            <p class="tagline-tendencias-pc">Eleva tu <span class="marca-purpura">AURA</span> con las últimas tendencias</p>
+
+            <!-- HERO SECCIÓN INFORMATIVA -->
+            <section class="hero-subida-pc">
+                <h1 class="titulo-subida">¿Eres Artista o Podcaster?</h1>
+                <p class="descripcion-subida">Sube tus pistas en alta fidelidad, conecta directamente con tu audiencia y mantén el 100% del control de tu propiedad intelectual.</p>
+            </section>
+
+            <!-- ZONA DE ARRASTRE DE ARCHIVOS  -->
+            <section class="zona-drop-neumorfica">
+                <div class="icono-nube-subir">☁️</div>
+                <h2>SUBE TU CONTENIDO</h2>
+                <p>arrastra tu archivo aquí o explora tus carpetas</p>
+                <span class="especificaciones-archivo">Soporta archivos Mp3, WAV y FLAC (Máx de 250Mb)</span>
+            </section>
+
+            <!-- FORMULARIO DE INFORMACIÓN COMPACTO -->
+            <section class="seccion-formulario-subida">
+                
+                <div class="pildora-titulo-pc">
+                    <h2>Información</h2>
+                </div>
+
+               <form class="formulario-subida-neumorfico" id="form-lanzar-musica">
+                    <div class="rejilla-inputs-subida">
+                        
+                        <div class="grupo-campo-subida">
+                            <label for="nombre-usuario">Tu Nombre / Nickname</label>
+                            <input type="text" id="nombre-usuario" placeholder="Ej: Pedro_Aura" required>
+                        </div>
+
+                        <div class="grupo-campo-subida">
+                            <label for="nombre-playlist">Nombre de tu Playlist o Audio</label>
+                            <input type="text" id="nombre-playlist" placeholder="Ej: Vibes de la Isla 🌴" required>
+                        </div>
+
+                        <div class="grupo-campo-subida campo-ancho-completo">
+                            <label for="descripcion-user">Dedicatoria o Mensaje para DJ Aura</label>
+                            <input type="text" id="descripcion-user" placeholder="Ej: Ponme música para escuchar en Playa el Yaque" required>
+                        </div>
+
+                    </div>
+
+                    <div class="contenedor-lanzar">
+                        <button type="submit" class="boton-lanzar-neumorfico">COMPARTIR EN AURA</button>
+                    </div>
+                </form>
+
+            </section>
+
+            <!-- CARACTERÍSTICAS INFERIORES DE TRES COLUMNAS -->
+            <section class="iconos-caracteristicas-subida">
+                <div class="item-caracteristica-subida">
+                    <span class="icono-subida-item">🎧</span>
+                    <p>Playlist Personalizada<br>o Inteligente</p>
+                </div>
+                <div class="item-caracteristica-subida">
+                    <span class="icono-subida-item">📊</span>
+                    <p>Sube tus canciones<br>sin intermediarios</p>
+                </div>
+                <div class="item-caracteristica-subida">
+                    <span class="icono-subida-item">🚀</span>
+                    <p>Estadísticas reales<br>de tu audiencia</p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- PIE DE PÁGINA GLOBAL -->
+        <footer id="pie-pagina-global">
+            <div class="fila-superior-footer">
+                <div class="marca-footer">
+                    <img src="img/mi-logo.png" alt="Logo de AURA" class="imagen-logo">
+                    <span>AURA</span>
+                </div>
+                <div class="bloque-enlaces-footer">
+                    <p>Tendencias Mundiales | Géneros Populares | Listas de Moda</p>
+                    <p>Sube tu Música | Centro para Artistas | Estadísticas</p>
+                    <p>Sobre Nosotros | Soporte | Contacto</p>
+                </div>
+            </div>
+            <div class="fila-inferior-footer">
+                <p>&copy; 2026 AURA Music Inc. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+
+    </div>
+
+        <script src="js/script.js"></script>
+
+</body>
+</html>

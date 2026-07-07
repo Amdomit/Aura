@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA - Iniciar Sesión</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Montserrat:wght@700&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Style/style.css">
+</head>
+<body>
+
+    <!-- CABECERA GLOBAL (Igual a tu imagen) -->
+    <header id="cabecera-global">
+        <div class="logotipo">
+            <img src="img/mi-logo.png" alt="Logo de AURA" class="imagen-logo">
+            <span>AURA</span>
+        </div>
+        <nav class="enlaces-navegacion">
+            <a href="index.html" class="enlace-simple boton-nav">Inicio</a>
+            <a href="inicio.html" class="enlace-simple boton-nav">Iniciar Sesión</a>
+            <a href="registro.html" class="boton-destacado boton-nav">Crear una cuenta</a>
+            <a href="index.html#creadores" class="enlace-artista boton-nav">Para artistas</a>
+        </nav>
+    </header>
+
+    <!-- CUERPO DE LA INTERFAZ  -->
+    <main class="contenedor-vista-login">
+        
+        <p class="texto-tendencias-alerta">Eleva tu <span class="marca-purpura">AURA</span> con las últimas tendencias</p>
+
+        <h1 class="titulo-principal-login">¿Ya tienes una cuenta?</h1>
+        <p class="descripcion-principal-login">Ingresa a tu cuenta para gestionar tus playlists, subir contenido en alta fidelidad y conectar con tu audiencia sin intermediarios.</p>
+
+        <div class="bloque-badge-informacion">
+            <h2>Iniciar Sesión</h2>
+        </div>
+
+        <!-- Formulario con Inputs idénticos a los de la captura -->
+        <form class="formulario-estilo-captura">
+            
+            <div class="campo-formulario-captura">
+                <label>Correo electrónico</label>
+                <input type="email" placeholder="Ej: tu-correo@aura.com" required>
+            </div>
+
+            <div class="campo-formulario-captura">
+                <label>Contraseña</label>
+                <input type="password" placeholder="••••••••" required>
+            </div>
+
+            <div class="contenedor-boton-lanzar">
+                <button type="submit" class="boton-lanzar-login">LANZAR</button>
+            </div>
+        </form>
+
+        <!-- Tres Columnas de Características Inferiores -->
+        <section class="iconos-caracteristicas-captura">
+            <div class="item-caracteristica-captura">
+                <span class="icono-item">🎧</span>
+                <p>Playlist Personalizada o Inteligente</p>
+            </div>
+            <div class="item-caracteristica-captura">
+                <span class="icono-item">📊</span>
+                <p>Sube tus canciones sin intermediarios</p>
+            </div>
+            <div class="item-caracteristica-captura">
+                <span class="icono-item">🚀</span>
+                <p>Estadísticas reales de tu audiencia</p>
+            </div>
+        </section>
+
+        <!-- Sección Artistas Emergentes -->
+        <section class="seccion-artistas-inferior">
+            <h3 class="titulo-artistas-emergentes">Artistas Emergentes</h3>
+            <div class="galeria-artistas-captura">
+                <div class="tarjeta-artista-redonda login-posicion-1"></div>
+                <div class="tarjeta-artista-redonda login-posicion-2"></div>
+                <div class="tarjeta-artista-redonda login-posicion-3"></div>
+            </div>
+            <div class="flecha-abajo-decorativa">▼</div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA MORADO GLOBAL -->
+    <footer id="pie-pagina-global">
+        <div class="fila-superior-footer">
+            <div class="marca-footer">
+                <img src="img/mi-logo.png" alt="Logo de AURA" class="imagen-logo">
+                <span>AURA</span>
+            </div>
+            <div class="bloque-enlaces-footer">
+                <p>Tendencias Mundiales | Géneros Populares | Listas de Moda</p>
+                <p>Sube tu Música | Centro para Artistas | Estadísticas</p>
+                <p>Sobre Nosotros | Soporte | Contacto</p>
+            </div>
+        </div>
+        <div class="fila-inferior-footer">
+            <p>&copy; 2026 AURA Music Inc. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
